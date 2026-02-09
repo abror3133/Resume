@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abror Hidoyatov | Frontend & IoT Specialist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .lang-section {
+            display: none;
+        }
+
+        .active-lang {
+            display: block;
+        }
+
+        .skill-badge {
+            @apply px-3 py-1 bg-blue-50 text-blue-700 rounded-md text-xs font-bold border border-blue-100;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900 pb-20">
+
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md border-b border-slate-200 z-50">
+        <div class="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="font-bold text-xl tracking-tighter text-blue-600">RESUME</span>
+            <div class="flex gap-1 bg-slate-100 p-1 rounded-lg">
+                <button onclick="changeLang('uz')"
+                    class="lang-btn px-4 py-1.5 rounded-md text-xs font-bold transition active" id="btn-uz">UZ</button>
+                <button onclick="changeLang('ru')" class="lang-btn px-4 py-1.5 rounded-md text-xs font-bold transition"
+                    id="btn-ru">RU</button>
+                <button onclick="changeLang('en')" class="lang-btn px-4 py-1.5 rounded-md text-xs font-bold transition"
+                    id="btn-en">EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="max-w-4xl mx-auto pt-28 px-6">
+
+        <header class="flex flex-col md:flex-row gap-8 items-start mb-12 pb-12 border-b border-slate-200">
+            <div class="w-32 h-32 flex-shrink-0 relative group">
+                <img src="https://i.ibb.co/MxTgHh5w/abror-photo.jpg" id="profile-img" alt="Abror Hidoyatov"
+                    class="w-full h-full object-cover rounded-2xl shadow-xl border-2 border-white bg-slate-200">
+                <div
+                    class="absolute inset-0 flex items-center justify-center bg-black/20 opacity-0 group-hover:opacity-100 transition rounded-2xl pointer-events-none">
+                    <span class="text-white text-[10px] font-bold uppercase tracking-widest">Profile</span>
+                </div>
+            </div>
+            <div class="flex-1">
+                <h1 class="text-4xl font-extrabold tracking-tight mb-2 uppercase">Xidoyatov Abror</h1>
+                <p class="text-blue-600 font-bold text-lg mb-6">Frontend Developer | IoT & Embedded Systems Specialist
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-[13px] font-semibold text-slate-600">
+                    <a href="tel:+998934288118"
+                        class="flex items-center gap-2 underline decoration-slate-200 hover:decoration-blue-400 transition underline-offset-4 font-bold">TEL:
+                        +998 (93) 428 81 18</a>
+                    <a href="https://t.me/ab707_all" target="_blank"
+                        class="flex items-center gap-2 underline decoration-slate-200 hover:decoration-blue-400 transition underline-offset-4 font-bold">TG:
+                        @ab707_all</a>
+                    <a href="mailto:abrorhidoyatov31@gmail.com"
+                        class="flex items-center gap-2 underline decoration-slate-200 hover:decoration-blue-400 transition underline-offset-4 font-bold">MAIL:
+                        abrorhidoyatov31@gmail.com</a>
+                    <a href="https://github.com/abror3133" target="_blank"
+                        class="flex items-center gap-2 underline decoration-slate-200 hover:decoration-blue-400 transition underline-offset-4 font-bold">GH:
+                        github.com/abror3133</a>
+                    <a href="https://linkedin.com/in/abror-xidoyatov-46461638a" target="_blank"
+                        class="flex items-center gap-2 underline decoration-slate-200 hover:decoration-blue-400 transition underline-offset-4 font-bold">LI:
+                        linkedin.com/in/abror</a>
+                    <div class="flex items-center gap-2 underline decoration-slate-200 underline-offset-4 font-bold">
+                        LOC: Toshkent shahri</div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div id="lang-uz" class="lang-section active-lang space-y-12">
+               <section>
+    <h2 class="text-sm font-black uppercase tracking-widest text-blue-600 mb-4">Maqsad</h2>
+    <div class="space-y-4 text-slate-700 leading-relaxed font-medium">
+        <p>
+            <strong class="text-slate-900 uppercase text-[11px] tracking-wider">Frontend & Career Path:</strong><br>
+            Hozirgi kunda Next.js, TypeScript va Tailwind CSS yordamida yuqori sifatli foydalanuvchi interfeyslarini yaratishga e'tibor qaratganman. Maqsadim — backend texnologiyalarini o'zlashtirib, professional <strong>Full-stack</strong> dasturchi bo'lish.
+        </p>
+        <p>
+            <strong class="text-slate-900 uppercase text-[11px] tracking-wider">Web3 & Emerging Tech:</strong><br>
+            Blokcheyn va <strong>Web3</strong> ekotizimiga qiziqaman. Markazlashmagan ilovalar (dApps) mantiqi va ularni zamonaviy Frontend texnologiyalari bilan integratsiya qilish yo'nalishida izlanishdaman.
+        </p>
+        <p>
+            <strong class="text-slate-900 uppercase text-[11px] tracking-wider">IoT & Embedded:</strong><br>
+            Qo'shimcha yo'nalish sifatida <strong>IoT</strong> (Arduino/C++) tizimlariga qiziqaman. Bu apparat va dasturiy ta'minot o'rtasidagi bog'liqlikni tushunishimda muhim rol o'ynaydi.
+        </p>
+    </div>
+</section>
+                <section>
+                    <h2 class="text-sm font-black uppercase tracking-widest text-blue-600 mb-6">Texnik Ko'nikmalar</h2>
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <div>
+                            <h4 class="text-xs font-bold mb-3 text-slate-400 uppercase">Frontend</h4>
+                            <p class="text-sm text-slate-700 font-medium">HTML5, Semantic HTML, CSS3 (Flexbox, Grid),
+                                JavaScript (ES6+), React.js, Next.js 14, TypeScript, Tailwind CSS, SASS/SCSS.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold mb-3 text-slate-400 uppercase">IoT & Embedded</h4>
+                            <p class="text-sm text-slate-700 font-medium">Arduino programming, C/C++ asoslari, Sensorlar
+                                bilan ishlash, Elektron sxemalar mantiqi.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold mb-3 text-slate-400 uppercase">Tools & Design</h4>
+                            <p class="text-sm text-slate-700 font-medium">Git (GitHub/GitLab), VS Code, NPM, Figma
+                                (maketlar bilan ishlash).</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-sm font-black uppercase tracking-widest text-blue-600 mb-6">Loyihalar</h2>
+                    <div class="space-y-8">
+                        <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+                            <h3 class="font-bold text-lg mb-1">1. My-Shop Prototype (E-commerce Full-stack)</h3>
+                            <p class="text-blue-500 text-xs font-bold mb-4 italic text-slate-400 uppercase">Next.js 14,
+                                TypeScript, Tailwind CSS, Next API Routes</p>
+                            <ul class="text-sm text-slate-600 space-y-2 list-disc pl-4 font-medium">
+                                <li>Full-stack yondashuv: api/orders va api/products yo'nalishlari orqali backend
+                                    mantiqi ishlab chiqilgan.</li>
+                                <li>Admin Dashboard: Mahsulotlarni boshqarish va buyurtmalar monitoringi paneli.</li>
+                                <li>Texnologiyalar: TypeScript va Context API orqali holat boshqaruvi.</li>
+                            </ul>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+                            <h3 class="font-bold text-lg mb-1">2. DIY Radar System with USB Launcher</h3>
+                            <p class="text-blue-500 text-xs font-bold mb-4 italic text-slate-400 uppercase">Arduino,
+                                Ultratovush datchiklari, Servo motorlar, C++</p>
+                            <ul class="text-sm text-slate-600 space-y-2 list-disc pl-4 font-medium">
+                                <li>Atrofdagi ob'ektlarni aniqlovchi radar tizimi noldan yig'ildi va dasturlandi.</li>
+                                <li>USB Launcher qurilmasini avtomatik nishonga olish va boshqarish mantiqi ishlab
+                                    chiqildi.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="mt-12 pt-12 border-t border-slate-200 grid md:grid-cols-2 gap-12">
+                    <div>
+                        <h2 class="text-sm font-black uppercase tracking-widest text-blue-600 mb-6">Ta'lim va kurslar
+                        </h2>
+                        <div class="space-y-4">
+                            <p class="font-bold">Kimyo International University of Tashkent</p>
+                            <p class="text-sm text-slate-600 italic">Information Systems and Engineering (2022-2026)</p>
+                            <p class="text-sm text-slate-700 leading-relaxed font-medium">Mustaqil ta'lim: W3schools,
+                                YouTube platformalari va texnik hujjatlar orqali bilimlarimni oshirib bormoqdaman.</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h2 class="text-sm font-black uppercase tracking-widest text-blue-600 mb-6">Tillar</h2>
+                        <div class="space-y-3 text-sm font-bold">
+                            <div class="flex justify-between border-b border-slate-100 pb-2"><span>O'ZBEK TILI:</span>
+                                <span>ONA TILI</span></div>
+                            <div class="flex justify-between border-b border-slate-100 pb-2"><span>RUS TILI:</span>
+                                <span>YAXSHI</span></div>
+                            <div class="flex justify-between"><span>INGLIZ TILI:</span> <span>BOSHLANG'ICH</span></div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div id="lang-ru" class="lang-section space-y-12">
+                <section>
+    <h2 class="text-sm font-black uppercase tracking-widest text-blue-600 mb-4">Цель</h2>
+    <div class="space-y-4 text-slate-700 leading-relaxed font-medium">
+        <p>
+            <strong class="text-slate-900 uppercase text-[11px] tracking-wider">Frontend & Career Path:</strong><br>
+            На данный момент я полностью сфокусирован на создании высококачественных и оптимизированных пользовательских интерфейсов с использованием Next.js, TypeScript и Tailwind CSS. Моя цель — глубокое освоение бэкенд-технологий и профессиональный рост до уровня <strong>Full-stack</strong> разработчика.
+        </p>
+        <p>
+            <strong class="text-slate-900 uppercase text-[11px] tracking-wider">Web3 & Emerging Tech:</strong><br>
+            Меня глубоко интересуют децентрализованные технологии и экосистема <strong>Web3</strong>. Я изучаю логику dApps и методы их интеграции с современным фронтендом.
+        </p>
+        <p>
+            <strong class="text-slate-900 uppercase text-[11px] tracking-wider">IoT & Embedded:</strong><br>
+            В качестве дополнительного направления увлекаюсь <strong>IoT</strong> (Arduino/C++). Это помогает мне лучше понимать взаимодействие между аппаратным и программным обеспечением.
+        </p>
+    </div>
+</section>
+
+                <section>
+                    <h2 class="text-sm font-black uppercase tracking-widest text-blue-600 mb-6">Технические Навыки</h2>
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <div>
+                            <h4 class="text-xs font-bold mb-3 text-slate-400 uppercase">Frontend</h4>
+                            <p class="text-sm text-slate-700 font-medium">HTML5, CSS3, JS (ES6+), React.js, Next.js 14,
+                                TypeScript, Tailwind CSS, SASS.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold mb-3 text-slate-400 uppercase">IoT & Embedded</h4>
+                            <p class="text-sm text-slate-700 font-medium">Программирование Arduino, основы C/C++, работа
+                                с датчиками, логика схем.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold mb-3 text-slate-400 uppercase">Tools</h4>
+                            <p class="text-sm text-slate-700 font-medium">Git (GitHub), VS Code, NPM, Figma.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-sm font-black uppercase tracking-widest text-blue-600 mb-6">Проекты</h2>
+                    <div class="space-y-8">
+                        <div class="bg-white p-6 rounded-xl border border-slate-200">
+                            <h3 class="font-bold text-lg mb-1">1. My-Shop Prototype (E-commerce)</h3>
+                            <p class="text-blue-500 text-xs font-bold mb-4 italic text-slate-400 uppercase">Next.js 14,
+                                TypeScript, Tailwind CSS, Next API Routes</p>
+                            <ul class="text-sm text-slate-600 space-y-2 list-disc pl-4 font-medium">
+                                <li>Full-stack: реализована логика бэкенда через API Routes.</li>
+                                <li>Админ-панель: мониторинг заказов и управление продуктами.</li>
+                            </ul>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+                            <h3 class="font-bold text-lg mb-1">2. DIY Radar System with USB Launcher</h3>
+                            <p class="text-blue-500 text-xs font-bold mb-4 italic text-slate-400 uppercase">Arduino,
+                                Ультразвуковые датчики, Сервоприводы, C++</p>
+                            <ul class="text-sm text-slate-600 space-y-2 list-disc pl-4 font-medium">
+                                <li>Разработана система радара для обнаружения объектов с нуля.</li>
+                                <li>Создана логика автоматического прицеливания для USB-лаунчера.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="mt-12 pt-12 border-t border-slate-200 grid md:grid-cols-2 gap-12">
+                    <div>
+                        <h2 class="text-sm font-black uppercase tracking-widest text-blue-600 mb-6">Образование и курсы
+                        </h2>
+                        <div class="space-y-4">
+                            <p class="font-bold">Kimyo International University of Tashkent</p>
+                            <p class="text-sm text-slate-600 italic">Information Systems and Engineering (2022-2026)</p>
+                            <p class="text-sm text-slate-700 leading-relaxed font-medium">Самообразование: Повышаю
+                                знания через W3schools, YouTube и техническую документацию.</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h2 class="text-sm font-black uppercase tracking-widest text-blue-600 mb-6">Языки</h2>
+                        <div class="space-y-3 text-sm font-bold">
+                            <div class="flex justify-between border-b border-slate-100 pb-2"><span>УЗБЕКСКИЙ:</span>
+                                <span>РОДНОЙ</span></div>
+                            <div class="flex justify-between border-b border-slate-100 pb-2"><span>РУССКИЙ:</span>
+                                <span>ХОРОШО</span></div>
+                            <div class="flex justify-between"><span>АНГЛИЙСКИЙ:</span> <span>АНГЛИЙСКИЙ: БАЗОВЫЙ</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div id="lang-en" class="lang-section space-y-12">
+                
+              <section>
+    <h2 class="text-sm font-black uppercase tracking-widest text-blue-600 mb-4">Objective</h2>
+    <div class="space-y-4 text-slate-700 leading-relaxed font-medium">
+        <p>
+            <strong class="text-slate-900 uppercase text-[11px] tracking-wider">Frontend & Career Path:</strong><br>
+            Currently, I am fully focused on developing high-performance and optimized user interfaces using Next.js, TypeScript, and Tailwind CSS. My long-term goal is to master backend technologies and evolve into a professional <strong>Full-stack</strong> developer.
+        </p>
+        <p>
+            <strong class="text-slate-900 uppercase text-[11px] tracking-wider">Web3 & Emerging Tech:</strong><br>
+            I have a strong interest in decentralized technologies and the <strong>Web3</strong> ecosystem. I am exploring the logic of dApps and their integration with modern frontend frameworks.
+        </p>
+        <p>
+            <strong class="text-slate-900 uppercase text-[11px] tracking-wider">IoT & Embedded:</strong><br>
+            Additionally, I am passionate about <strong>IoT</strong> and Embedded systems (Arduino/C++). This interest enhances my understanding of the synergy between hardware and software.
+        </p>
+    </div>
+</section>
+                <section>
+                    <h2 class="text-sm font-black uppercase tracking-widest text-blue-600 mb-6">Technical Skills</h2>
+                    <div class="grid md:grid-cols-3 gap-8">
+                        <div>
+                            <h4 class="text-xs font-bold mb-3 text-slate-400 uppercase">Frontend</h4>
+                            <p class="text-sm text-slate-700 font-medium">HTML5, Semantic HTML, CSS3, JS (ES6+),
+                                React.js, Next.js 14, TypeScript, Tailwind CSS.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold mb-3 text-slate-400 uppercase">IoT & Embedded</h4>
+                            <p class="text-sm text-slate-700 font-medium">Arduino programming, C/C++ basics, Sensor
+                                integration, Electronic circuit logic.</p>
+                        </div>
+                        <div>
+                            <h4 class="text-xs font-bold mb-3 text-slate-400 uppercase">Tools</h4>
+                            <p class="text-sm text-slate-700 font-medium">Git (GitHub), VS Code, NPM, Figma.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-sm font-black uppercase tracking-widest text-blue-600 mb-6">Projects</h2>
+                    <div class="space-y-8">
+                        <div class="bg-white p-6 rounded-xl border border-slate-200">
+                            <h3 class="font-bold text-lg mb-1">1. My-Shop Prototype (E-commerce)</h3>
+                            <p class="text-blue-500 text-xs font-bold mb-4 italic text-slate-400 uppercase">Next.js 14,
+                                TypeScript, Tailwind CSS, Next API Routes</p>
+                            <ul class="text-sm text-slate-600 space-y-2 list-disc pl-4 font-medium">
+                                <li>Full-stack approach using API Routes for backend logic.</li>
+                                <li>Admin Dashboard for product management and order monitoring.</li>
+                            </ul>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl border border-slate-200">
+                            <h3 class="font-bold text-lg mb-1">2. DIY Radar System with USB Launcher</h3>
+                            <p class="text-blue-500 text-xs font-bold mb-4 italic text-slate-400 uppercase">Arduino,
+                                Ultrasonic sensors, Servo motors, C++</p>
+                            <ul class="text-sm text-slate-600 space-y-2 list-disc pl-4 font-medium">
+                                <li>Developed a custom radar system for object detection from scratch.</li>
+                                <li>Implemented automatic targeting logic for a USB launcher.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="mt-12 pt-12 border-t border-slate-200 grid md:grid-cols-2 gap-12">
+                    <div>
+                        <h2 class="text-sm font-black uppercase tracking-widest text-blue-600 mb-6">Education & Courses
+                        </h2>
+                        <div class="space-y-4">
+                            <p class="font-bold">Kimyo International University of Tashkent</p>
+                            <p class="text-sm text-slate-600 italic">Information Systems and Engineering (2022-2026)</p>
+                            <p class="text-sm text-slate-700 leading-relaxed font-medium">Self-education: Improving
+                                skills through W3schools, YouTube, and technical documentation.</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h2 class="text-sm font-black uppercase tracking-widest text-blue-600 mb-6">Languages</h2>
+                        <div class="space-y-3 text-sm font-bold">
+                            <div class="flex justify-between border-b border-slate-100 pb-2"><span>UZBEK:</span>
+                                <span>NATIVE</span></div>
+                            <div class="flex justify-between border-b border-slate-100 pb-2"><span>RUSSIAN:</span>
+                                <span>GOOD</span></div>
+                            <div class="flex justify-between"><span>ENGLISH:</span> <span>BASIC</span></div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        function changeLang(lang) {
+            document.querySelectorAll('.lang-section').forEach(s => s.classList.remove('active-lang'));
+            document.getElementById('lang-' + lang).classList.add('active-lang');
+
+            document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('bg-blue-600', 'text-white'));
+            document.getElementById('btn-' + lang).classList.add('bg-blue-600', 'text-white');
+        }
+        changeLang('uz');
+    </script>
+</body>
+
+</html>
